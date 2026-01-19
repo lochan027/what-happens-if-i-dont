@@ -97,7 +97,6 @@ The app includes comprehensive mock data for:
 - Car maintenance
 - Generic situations
 
-Perfect for hackathon demos without API keys!
 
 ## 📁 Project Structure
 
@@ -125,14 +124,6 @@ d:/what/
 │   └── globals.css               # Global styles
 └── [config files]
 ```
-
-## 🎯 Hackathon Judges: Key Features
-
-1. **Hybrid LLM Strategy** - Groq for reasoning + Perplexity for facts
-2. **Graceful Degradation** - Works with mock data if APIs fail
-3. **Accessibility** - Keyboard navigation, reduced-motion support
-4. **Professional UI** - Framer Motion animations, responsive design
-5. **Clear Code** - Well-commented, easy to understand workflow
 
 ## ⚠️ Disclaimer
 
